@@ -349,7 +349,7 @@
     },
     "caddy@2.11.4": {
       "last_modified": "2026-08-01T16:34:20Z",
-      "plugin_version": "0.0.3",
+      "plugin_version": "0.0.4",
       "resolved": "github:NixOS/nixpkgs/a5cbcfe954791221bfffe2307f7d1a1bf61a871e#caddy",
       "source": "devbox-search",
       "version": "2.11.4",
@@ -914,6 +914,34 @@
     },
     "github:NixOS/nixpkgs/nixpkgs-unstable": {
       "resolved": "github:NixOS/nixpkgs/573c650e8a14b2faa0041645ab18aed7e60f0c9a?lastModified=1741865919&narHash=sha256-4thdbnP6dlbdq%2BqZWTsm4ffAwoS8Tiq1YResB%2BRP6WE%3D"
+    },
+    "glibcLocales@latest": {
+      "last_modified": "2026-12-14T13:55:37Z",
+      "resolved": "github:NixOS/nixpkgs/898d20eb25585b8c1943adfe41b3da52a14f4575#glibcLocales",
+      "source": "devbox-search",
+      "version": "2.44-79",
+      "systems": {
+        "aarch64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/w83fmq6dvpa80rpmwnrcgq2kc5gbl7ib-glibc-locales-2.44-79",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/w83fmq6dvpa80rpmwnrcgq2kc5gbl7ib-glibc-locales-2.44-79"
+        },
+        "x86_64-linux": {
+          "outputs": [
+            {
+              "name": "out",
+              "path": "/nix/store/gcjyij7icrjqn9avzdg22244j4dxliyp-glibc-locales-2.44-79",
+              "default": true
+            }
+          ],
+          "store_path": "/nix/store/gcjyij7icrjqn9avzdg22244j4dxliyp-glibc-locales-2.44-79"
+        }
+      }
     },
     "gnupg@2.4.9": {
       "last_modified": "2026-03-23T05:26:49Z",
@@ -2232,41 +2260,41 @@
         }
       }
     },
-    "pi-coding-agent@0.83.0": {
-      "last_modified": "2026-08-01T16:34:20Z",
-      "resolved": "github:NixOS/nixpkgs/a5cbcfe954791221bfffe2307f7d1a1bf61a871e#pi-coding-agent",
+    "pi-coding-agent@1.10.0": {
+      "last_modified": "2026-12-14T13:55:37Z",
+      "resolved": "github:NixOS/nixpkgs/898d20eb25585b8c1943adfe41b3da52a14f4575#pi-coding-agent",
       "source": "devbox-search",
-      "version": "0.83.0",
+      "version": "1.10.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/wyl807gm822xrb3r4izbph3xvjlkwdp4-pi-coding-agent-0.83.0",
+              "path": "/nix/store/qcl2gpqm09g6l9zy63wjzqd618qbzjsc-pi-coding-agent-1.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/wyl807gm822xrb3r4izbph3xvjlkwdp4-pi-coding-agent-0.83.0"
+          "store_path": "/nix/store/qcl2gpqm09g6l9zy63wjzqd618qbzjsc-pi-coding-agent-1.10.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/f0n08dwlqgxl4bjhkr4089zqxxvvlg2n-pi-coding-agent-0.83.0",
+              "path": "/nix/store/2wrmcw2iyln3bmlia5mrnsb47zyj3agp-pi-coding-agent-1.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/f0n08dwlqgxl4bjhkr4089zqxxvvlg2n-pi-coding-agent-0.83.0"
+          "store_path": "/nix/store/2wrmcw2iyln3bmlia5mrnsb47zyj3agp-pi-coding-agent-1.10.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/fwr5bycylca4fcyb7rlh9g1935jimcrw-pi-coding-agent-0.83.0",
+              "path": "/nix/store/fxh6pbs5b1d60pi7yd3r8znprqrc0ibp-pi-coding-agent-1.10.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/fwr5bycylca4fcyb7rlh9g1935jimcrw-pi-coding-agent-0.83.0"
+          "store_path": "/nix/store/fxh6pbs5b1d60pi7yd3r8znprqrc0ibp-pi-coding-agent-1.10.0"
         }
       }
     },
